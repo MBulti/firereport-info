@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light;
+  font: 100%/1.6 system-ui, -apple-system, sans-serif;
+  color: #242328;
+  background: #f9f8f6;
+  --accent: #a5162a;
+  --line: #ded8d5;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrap { width: min(100% - 2rem, 45rem); margin-inline: auto; }
+a { color: var(--accent); text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: .14em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.skip { position: absolute; top: .5rem; left: .5rem; padding: .5rem; background: white; transform: translateY(-150%); }
+.skip:focus { transform: none; }
+.site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem; padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; gap: .7rem; align-items: center; color: inherit; font-weight: 700; text-decoration: none; }
+.brand img { display: block; border-radius: .65rem; }
+nav, .links, .footer { display: flex; gap: .4rem 1.15rem; flex-wrap: wrap; }
+nav a, .footer a { display: inline-block; padding-block: .35rem; }
+[aria-current="page"] { color: inherit; font-weight: 650; }
+main { padding-block: clamp(1.75rem, 5vw, 3rem); overflow-wrap: anywhere; }
+h1, h2 { line-height: 1.2; margin: 0 0 .75rem; }
+h1 { font-size: clamp(1.9rem, 6vw, 2.85rem); letter-spacing: -.025em; }
+h2 { font-size: 1.25rem; }
+p { margin: 0 0 .85rem; }
+.intro { font-size: 1.12rem; color: #57525a; }
+section { margin-top: 1.8rem; }
+details { border-bottom: 1px solid var(--line); }
+summary { padding: .7rem 0; cursor: pointer; font-weight: 600; }
+.contact, .notice { padding: 1rem 1.2rem; background: #fff; border: 1px solid var(--line); border-radius: .65rem; }
+.contact p:last-child { margin-bottom: 0; }
+.button { display: inline-block; padding: .55rem .9rem; border-radius: .4rem; color: white; background: var(--accent); font-weight: 650; }
+.email { overflow-wrap: anywhere; }
+.notice { border-left: .25rem solid var(--accent); }
+.footer { padding-block: 1rem 2rem; border-top: 1px solid var(--line); }
